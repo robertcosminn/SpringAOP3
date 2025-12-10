@@ -1,0 +1,27 @@
+package org.example.model;
+
+public class Comment {
+
+    private String author;
+    private String text;
+
+    public void setAuthor(String author) {
+        this.author = author;
+    }
+
+    public void setText(String text) {
+        this.text = text;
+    }
+
+    public String getAuthor() {
+        return author;
+    }
+
+    public String getText() {
+        return text;
+    }
+
+    public String toString(){
+        return ("The comment contains the author: __" + getAuthor() + "__ and the text: __" + getText() + "__");
+    }
+}
